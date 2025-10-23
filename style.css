@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+body{
+    position: relative;
+}
+header{
+    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0);
+    gap: 35px;
+}
+video{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+.showcase{
+    position: absolute;
+    width: 300px;
+    height: 150px;
+    font-size: 30px;
+    gap: 30px;
+    top: 300px;
+    left: 150px;
+}
+.showcase > h2{
+    font-size: 30px;
+}
+.showcase > button{
+    margin-top: 20px;
+    font-size: 15px;
+}
+button{
+    width: 200px;
+    height: 50px;
+    background-color: rgba(58, 58, 58, 0.616);
+    top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+button:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+body{
+    position: relative;
+}
+video{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+.showcase1{
+    position: absolute;
+    width: 630px;
+    height: 150px;
+    font-size: 30px;
+    gap: 30px;
+    top: 950px;
+    left: 250px;
+    gap: 10px;
+}
+.showcase1 > h2{
+    width: 300px;
+    font-size: 30px;
+}
+button1{
+    width: 200px;
+    height: 50px;
+    background-color: rgba(58, 58, 58, 0.616);
+    top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+button1:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+video{
+    width: 100%;
+    height: 117vh;
+    object-fit: cover;
+}
+.showcase2{
+    position: absolute;
+    width: 630px;
+    height: 150px;
+    font-size: 30px;
+    gap: 30px;
+    top: 1900px;
+    left: 710px;
+    gap: 10px;
+}
+.showcase2 > h2{
+    width: 400px;
+    font-size: 30px;
+}
+button2{
+    width: 200px;
+    height: 50px;
+    background-color: rgba(58, 58, 58, 0.616);
+    top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+button2:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+video{
+    width: 100%;
+    height: 117vh;
+    object-fit: cover;
+}
+.showcase3{
+    position: absolute;
+    width: 630px;
+    height: 150px;
+    font-size: 30px;
+    gap: 30px;
+    top: 2500px;
+    left: 90px;
+    gap: 10px;
+}
+.showcase3 > h2{
+    width: 400px;
+    font-size: 30px;
+}
+button3{
+    width: 200px;
+    height: 50px;
+    background-color: rgba(58, 58, 58, 0.616);
+    top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+button3:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+video{
+    width: 100%;
+    height: 117vh;
+    object-fit: cover;
+}
+.showcase4{
+    position: absolute;
+    width: 550px;
+    height: 150px;
+    font-size: 30px;
+    gap: 30px;
+    top: 3200px;
+    left: 770px;
+    gap: 10px;
+}
+.showcase4 > h2{
+    width: 400px;
+    font-size: 30px;
+}
+button4{
+    width: 200px;
+    height: 50px;
+    background-color: rgba(58, 58, 58, 0.616);
+    top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+button4:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+video{
+    width: 100%;
+    height: 117vh;
+    object-fit: cover;
+}
+.showcase5{
+    position: absolute;
+    width: 550px;
+    height: 150px;
+    font-size: 30px;
+    gap: 30px;
+    top: 4300px;
+    left: 100px;
+    gap: 10px;
+}
+.showcase5 > h2{
+    width: 400px;
+    font-size: 30px;
+}
+button5{
+    width: 200px;
+    height: 50px;
+    background-color: rgba(58, 58, 58, 0.616);
+    top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+button5:hover{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+.img_fazor{
+    background-color: black;
+    width: 100%;
+    margin-top: -5px;
+    display: flex;
+}
+.img_fazor > img{
+    width: 100px;
+    height: 100px;
+}
+.img_fazor > p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
